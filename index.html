@@ -399,6 +399,8 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
 /* Ironlane: steel tread plate with a hazard edge */
 /* wetherlathe: timber laths hung from a steel beam */
 #wetherlathe .sign{--tx:var(--t-wood);padding-top:42px;border-radius:0}#wetherlathe .sign::before{inset:-4px -12px auto;height:26px;border-radius:2px;background:linear-gradient(#f08a5a,#b5482c 5px,#7c2c1a 6px 19px,#c9583a 20px,#8a3320);box-shadow:0 6px 7px #0007}#wetherlathe .sign::after{inset:32px 9px 9px}
+/* long name: sized to the board so it stays on one line */
+#wetherlathe .sign{container-type:inline-size}#wetherlathe .sign h2{font-size:6cqw;white-space:nowrap}
 #wetherlathe .body{--c:#5b3c28;--tx:repeating-linear-gradient(#0009 0 3px,#fff2 3px 4px,#0000 4px 36px),linear-gradient(#1d0f08b0,#1d0f08b0),var(--t-wood);--ts:auto,auto,420px;background-blend-mode:normal,normal,multiply}
 #ironlane .sign{--tx:var(--t-metal);padding-top:40px}#ironlane .sign::before{background:repeating-linear-gradient(-45deg,#ffc72e 0 16px,#14191b 16px 32px) 0 0/100% 15px no-repeat,radial-gradient(70% 130% at 50% -30%,#fff6,#fff0 70%)}
 #ironlane .sign::after{inset:23px 9px 9px}
