@@ -121,7 +121,7 @@ setTimeout(()=>loadStep(1),MAX);
  <div class="board">
   <h1>Hop on.<br>I built this<br>street.</h1>
   <p>I'm Mark, the Duda web designer and developer behind MarkDev, based in the Philippines. Every shop on this route is a website I designed, and the lights come on when you pull up.</p>
-  <div class="row"><a class="btn" href="#ironlane">Ride to the work</a><a class="btn alt" href="#contact">Start a project</a></div>
+  <div class="row"><a class="btn" href="#wetherlathe">Ride to the work</a><a class="btn alt" href="#contact">Start a project</a></div>
  </div>
 </section>
 
@@ -159,6 +159,13 @@ setTimeout(()=>loadStep(1),MAX);
 /* short laptop screens: picture beside the words, so the shop sign never slides under the header */
 @media(min-width:900px) and (max-height:800px){.board:has(.peek){width:min(620px,100%)}.body:has(.peek){display:grid;grid-template-columns:1.15fr 1fr;column-gap:22px;align-content:start}.peek{grid-row:span 2;align-self:start;margin:4px 0 0}.body:has(.peek) .row{grid-column:1/-1;margin-top:16px}}
 </style>
+<section class="stop" id="wetherlathe" data-name="Wetherlathe">
+ <article class="board"><div class="sign" style="--c:#f5b04c;--t:#2b1710"><h2>Wetherlathe Construction</h2></div>
+ <div class="body"><button class="peek" data-shop="wetherlathe" type="button" style="--ar:1263/681" aria-label="Look inside Wetherlathe Construction"><img src="work/wetherlathe-desktop.webp" width="1263" height="681" loading="lazy" alt=""></button>
+ <p class="kind">Home builder redesign, UK</p>
+ <p>Handing a builder your house takes trust. So the first screen says what they build, where they work and that one accountable team does it all.</p>
+ <div class="row"><button class="btn" data-shop="wetherlathe" type="button">Step inside</button><a class="btn alt" href="https://wetherlathe.vercel.app/" target="_blank" rel="noopener">Visit live site</a></div></div></article>
+</section>
 <section class="stop" id="ironlane" data-name="Ironlane">
  <article class="board"><div class="sign" style="--c:var(--red);--t:#fff"><h2>Ironlane Auto Care</h2></div>
  <div class="body"><button class="peek" data-shop="ironlane" type="button" style="--ar:1793/866" aria-label="Look inside Ironlane Auto Care"><img src="work/ironlane-desktop.webp" width="1793" height="866" loading="lazy" alt=""></button>
@@ -190,7 +197,7 @@ setTimeout(()=>loadStep(1),MAX);
 <section class="stop" id="private" data-name="Shutters down">
  <div class="board"><div class="sign"><h2>Some shops keep the shutters down</h2></div>
  <div class="body"><p>Some of my best client work is under NDA or can't be shown publicly. Email me and I'll share what I can.</p>
- <p>The rest is on the full project list. And the fifth project? You're riding in it. I designed this site too.</p>
+ <p>The rest is on the full project list. And the sixth project? You're riding in it. I designed this site too.</p>
  <div class="row"><a class="btn" href="https://docs.google.com/spreadsheets/d/1kFTji5cloG9QacUzEitoSLVVXtfRH3P_RxzvqD_SN4Q/edit?gid=0#gid=0" target="_blank" rel="noopener">View all projects</a><a class="btn alt" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=marklouieesio26@gmail.com&amp;su=Private%20work%20request" target="_blank" rel="noopener">Request private work</a></div></div></div>
 </section>
 
@@ -346,8 +353,8 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
 .menu a.seen img{filter:none}.menu a:hover img,.menu a:focus-visible img{filter:brightness(1.1);transform:scale(1.06)}
 .menu a:hover .ph,.menu a:focus-visible .ph{transform:translateY(-4px) rotate(-.7deg);border-color:var(--yellow)}
 .rd{position:relative;display:block;height:34px;margin:-6px -9px 9px;background:repeating-linear-gradient(90deg,#ffe9b0 0 14px,#0000 14px 28px) 0 50%/100% 3px no-repeat,linear-gradient(#0000 7px,#172a2f 7px calc(100% - 7px),#0000 calc(100% - 7px))}
-@media(min-width:1100px){.menu{grid-template-columns:repeat(6,minmax(0,1fr))}.menu a:nth-child(6n+1) .rd{margin-left:9px;border-radius:12px 0 0 12px}.menu a:nth-child(6n) .rd{margin-right:9px;border-radius:0 12px 12px 0}}
-@media(min-width:900px) and (max-width:1099px){.menu a:nth-child(4n+1) .rd{margin-left:9px;border-radius:12px 0 0 12px}.menu a:nth-child(4n) .rd{margin-right:9px;border-radius:0 12px 12px 0}}
+@media(min-width:1100px){.menu{grid-template-columns:repeat(7,minmax(0,1fr))}.menu a:nth-child(7n+1) .rd{margin-left:9px;border-radius:12px 0 0 12px}.menu a:nth-child(7n) .rd{margin-right:9px;border-radius:0 12px 12px 0}}
+@media(min-width:900px) and (max-width:1099px){.menu{grid-template-columns:repeat(5,minmax(0,1fr))}.menu a:nth-child(5n+1) .rd{margin-left:9px;border-radius:12px 0 0 12px}.menu a:nth-child(5n) .rd{margin-right:9px;border-radius:0 12px 12px 0}}
 .rd b{position:absolute;left:18px;top:0;min-width:34px;height:34px;padding:0 6px;border-radius:17px;display:grid;place-items:center;font:400 16px/1 var(--sign);background:#0c1c20;color:var(--ink);border:3px solid var(--ink)}
 .menu a.seen .rd b{background:var(--yellow);color:#06262c}
 .menu strong{display:block;font:400 18px/1.1 var(--sign);transition:color .15s}.menu small{display:block;font-size:15px;line-height:1.35;color:#d3e8e4;margin-top:4px}
@@ -370,11 +377,11 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
 .sign[style*="#fff"] h2{--hl:#0000;text-shadow:.03em .03em 0 #7d120b,.06em .06em 0 #7d120b,.09em .11em 5px #0006}
 .body{padding:24px 34px 34px;border-radius:0 0 7px 7px;--c:var(--board);box-shadow:inset 0 0 0 3px #0004,inset 0 9px 12px -5px #0008,inset 0 0 50px #0003}
 .body>*{position:relative;z-index:1}
-#driver .board,#ironlane .board,#skyshield .board,#prostream .board,#lumen .board,#private .board,#questions .board{--hang:1}
+#driver .board,#wetherlathe .board,#ironlane .board,#skyshield .board,#prostream .board,#lumen .board,#private .board,#questions .board{--hang:1}
 .board::before{content:"";position:absolute;z-index:-1;pointer-events:none}
 @media(min-width:900px){
  .stop:not(#start) .board::before{left:142px;right:142px;opacity:0;transition:opacity .35s;bottom:calc(100% - 12px);height:70vh;--k:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='34' fill='none'%3E%3Crect x='3.5' y='1' width='9' height='19' rx='4.5' stroke='%23141f21' stroke-width='4.4'/%3E%3Crect x='3.5' y='1' width='9' height='19' rx='4.5' stroke='%23a9b9b9' stroke-width='2.4'/%3E%3Cpath d='M8 16v20M8-2v6' stroke='%23141f21' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M8 16v20M8-2v6' stroke='%23d3dddb' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");background:var(--k) 0 100%/16px 34px repeat-y,var(--k) 100% 100%/16px 34px repeat-y}
- #driver .board,#ironlane .board,#skyshield .board,#prostream .board,#lumen .board,#private .board,#questions .board{transform:rotate(var(--sw,0deg));transform-origin:50% -340px}
+ #driver .board,#wetherlathe .board,#ironlane .board,#skyshield .board,#prostream .board,#lumen .board,#private .board,#questions .board{transform:rotate(var(--sw,0deg));transform-origin:50% -340px}
  .stop.cur .board{will-change:transform}
  .stop.cur .board::before{opacity:1!important}
  .stop#services .board::before,.stop#process .board::before,.stop#licence .board::before,.stop#contact .board::before{left:52px;right:52px;bottom:auto;top:30px;height:120vh;--k:linear-gradient(90deg,#1b2426,#93a3a4 35%,#5f6f71 60%,#1b2426);background:var(--k) 0 0/18px 100% no-repeat,var(--k) 100% 0/18px 100% no-repeat}
@@ -390,6 +397,9 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
 #driver .sign,#driver .body{--tx:var(--t-wood)}#driver .body{--c:#0f4249;--tx:linear-gradient(#0f424966,#0f424966),var(--t-wood);--ts:auto,420px;background-blend-mode:normal,multiply!important;--soft:#d3e8e4}
 
 /* Ironlane: steel tread plate with a hazard edge */
+/* wetherlathe: timber laths hung from a steel beam */
+#wetherlathe .sign{--tx:var(--t-wood);padding-top:42px;border-radius:0}#wetherlathe .sign::before{inset:-4px -12px auto;height:26px;border-radius:2px;background:linear-gradient(#f08a5a,#b5482c 5px,#7c2c1a 6px 19px,#c9583a 20px,#8a3320);box-shadow:0 6px 7px #0007}#wetherlathe .sign::after{inset:32px 9px 9px}
+#wetherlathe .body{--c:#5b3c28;--tx:repeating-linear-gradient(#0009 0 3px,#fff2 3px 4px,#0000 4px 36px),linear-gradient(#1d0f08b0,#1d0f08b0),var(--t-wood);--ts:auto,auto,420px;background-blend-mode:normal,normal,multiply}
 #ironlane .sign{--tx:var(--t-metal);padding-top:40px}#ironlane .sign::before{background:repeating-linear-gradient(-45deg,#ffc72e 0 16px,#14191b 16px 32px) 0 0/100% 15px no-repeat,radial-gradient(70% 130% at 50% -30%,#fff6,#fff0 70%)}
 #ironlane .sign::after{inset:23px 9px 9px}
 #ironlane .body{--c:#4d585c;--tx:linear-gradient(#0f1719d9,#0f1719d9),var(--t-tread);--ts:auto,150px;background-blend-mode:normal,multiply}
@@ -468,7 +478,7 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
   <p class="mean">Thank you for riding along. Hop on again any time.</p>
   <div class="gate">
    <i class="lamp" aria-hidden="true"></i>
-   <nav class="plk" aria-label="Projects" style="--c:var(--yellow)"><h2>The shops</h2><a href="#ironlane">Ironlane Auto Care</a><a href="#skyshield">SkyShield Roofing</a><a href="#prostream">ProStream Plumbing</a><a href="#lumen">Lumen Dental</a></nav>
+   <nav class="plk" aria-label="Projects" style="--c:var(--yellow)"><h2>The shops</h2><a href="#wetherlathe">Wetherlathe Construction</a><a href="#ironlane">Ironlane Auto Care</a><a href="#skyshield">SkyShield Roofing</a><a href="#prostream">ProStream Plumbing</a><a href="#lumen">Lumen Dental</a></nav>
    <nav class="plk" aria-label="About" style="--c:var(--turq)"><h2>The ride</h2><a href="#driver">About Mark</a><a href="#services">Services</a><a href="#process">How I work</a><a href="#questions">Questions</a></nav>
    <div class="plk" style="--c:var(--ink)"><div class="face"><h2>Talk to Mark</h2><img src="img/mark-esio-contact.webp" width="360" height="360" loading="lazy" alt="Mark Louie Esio"></div><a href="mailto:marklouieesio26@gmail.com">marklouieesio26@gmail.com</a><a href="https://www.linkedin.com/in/mark-louie-esio/" target="_blank" rel="noopener">LinkedIn</a><p>Philippines, working worldwide</p><p>Replies within 24 hours</p></div>
    <i class="lamp" aria-hidden="true"></i>
@@ -499,12 +509,14 @@ dialog .dh{background-image:linear-gradient(#fff4,#fff0 50%,#0002),var(--t-metal
    desktop: about 1600 x 1000.
 ------------------------------------------------------------------- */
 const SHOTS={
+ wetherlathe:{desktop:'work/wetherlathe-desktop.webp'},
  ironlane:{desktop:'work/ironlane-desktop.webp'},
  skyshield:{desktop:'work/skyshield-desktop.webp'},
  prostream:{desktop:'work/prostream-desktop.webp'},
  lumen:{desktop:'work/lumen-desktop.webp'}
 };
 const SHOP={
+ wetherlathe:{name:'WETHERLATHE',sub:'CONSTRUCTION',c:'#f5b04c',wall:'#9aa3a6',bg:'#1d3a66',ink:'#fff6e6'},
  ironlane:{name:'IRONLANE',sub:'AUTO CARE',c:'#e8372c',wall:'#a8453c',tex:'brick',bg:'#1c1a1f',ink:'#fff6e6'},
  skyshield:{name:'SKYSHIELD',sub:'ROOFING',c:'#2f8fe0',wall:'#3a77b3',tex:'wood',bg:'#e9f1f8',ink:'#12304d'},
  prostream:{name:'PROSTREAM',sub:'PLUMBING',c:'#1fc2b0',wall:'#43b3a9',tex:'tile',bg:'#f1fbf8',ink:'#0b3f42'},
@@ -554,7 +566,7 @@ const SF={};{
 /* ---------- stops, navigation, layout ---------- */
 const secs=$$('.stop'),N=secs.length,ids=secs.map(s=>s.id),GAP=30;
 /* map captions and pictures (stops/<id>.jpg) */
-const MAP={start:'Where the ride begins',driver:'About Mark',ironlane:'Project: auto repair',skyshield:'Project: roofing',prostream:'Project: plumbing',lumen:'Project: dental clinic',private:'NDA work and full project list',services:'What I can do for you',process:'How a website gets built',licence:'Certifications and tools',questions:'Common questions, answered',contact:'Start your project'};
+const MAP={start:'Where the ride begins',driver:'About Mark',wetherlathe:'Project: home builder',ironlane:'Project: auto repair',skyshield:'Project: roofing',prostream:'Project: plumbing',lumen:'Project: dental clinic',private:'NDA work and full project list',services:'What I can do for you',process:'How a website gets built',licence:'Certifications and tools',questions:'Common questions, answered',contact:'Start your project'};
 $('#menu').innerHTML=secs.map((s,i)=>`<a href="#${s.id}"><span class="ph"><img src="stops/${s.id}.jpg" alt="" width="480" height="300" loading="lazy"></span><span class="rd"><b>${i+1}</b><svg class="jp" viewBox="0 0 48 30" aria-hidden="true"><use href="#jp"/></svg></span><strong>${s.dataset.name}</strong><small>${MAP[s.id]}</small></a>`).join('');
 const cards=$$('#menu a');
 $('#route').insertAdjacentHTML('beforeend',secs.map(s=>`<a href="#${s.id}" aria-label="${s.dataset.name}"><span>${s.dataset.name}</span></a>`).join(''));
@@ -600,7 +612,7 @@ $('#horn').onclick=horn;
 
 /* step inside */
 let zoom=0,zoomTo=0;
-const ALT={ironlane:'Ironlane auto repair homepage: a red sports car on black with the headline Your car, fixed right. You, told straight.',skyshield:'SkyShield Roofing homepage: a roofer at work with the headline Protect your home with expert roofing',prostream:'ProStream Plumbing homepage: a plumber in a blue hard hat with the headline Precision Service. Reliable Flow.',lumen:'Lumen Dental homepage concept: a dentist treating a patient with the headline Confident smiles start with trusted care'};
+const ALT={wetherlathe:'Wetherlathe Construction homepage: a crane over a concrete building at sunset with the headline Homes built to weather well.',ironlane:'Ironlane auto repair homepage: a red sports car on black with the headline Your car, fixed right. You, told straight.',skyshield:'SkyShield Roofing homepage: a roofer at work with the headline Protect your home with expert roofing',prostream:'ProStream Plumbing homepage: a plumber in a blue hard hat with the headline Precision Service. Reliable Flow.',lumen:'Lumen Dental homepage concept: a dentist treating a patient with the headline Confident smiles start with trusted care'};
 const fig=(el,id)=>{const src=SHOTS[id].desktop;let n;
  if(src){n=new Image();n.src=src;n.alt=ALT[id]}else n=mk(1200,750,(g,w,h)=>shot(g,w,h,SHOP[id]));el.replaceChildren(n)};
 for(const b of $$('[data-shop]'))b.onclick=()=>{const id=b.dataset.shop,a=b.closest('article'),d=$('#inside'),sg=a.querySelector('.sign');
@@ -763,7 +775,7 @@ function shop(i,o){
  if(o.key&&SHOTS[o.key].desktop)picture(SHOTS[o.key].desktop,t=>{const a=t.image.width/t.image.height,w=Math.min(8,4*a);sm.map=t;sm.needsUpdate=true;scr.geometry=new T.PlaneGeometry(w,w/a)});
  /* rooftop sign */
  for(const x of[-2.8,2.8])box(g,.14,1.4,.14,dark,x,8.6,-4.4);
- const sT=o.sign||signT(o.name,o.c,['#ff8d6b','#ffc72e'].includes(o.c)?'#06262c':'#fff6e6',o.sub);const s=neon(g,em,7.6,1.5,sT,0,9.05,-4.3);box(g,7.8,1.7,.2,dark,0,9.05,-4.42);
+ const sT=o.sign||signT(o.name,o.c,['#ff8d6b','#ffc72e','#f5b04c'].includes(o.c)?'#06262c':'#fff6e6',o.sub);const s=neon(g,em,7.6,1.5,sT,0,9.05,-4.3);box(g,7.8,1.7,.2,dark,0,9.05,-4.42);
  const bm=[B('#ffd76b'),B('#ffd76b')];bm.forEach(m=>em.push([m,new T.Color('#ffdf86'),.1,1]));const sg=new T.SphereGeometry(.09,6,6);for(let k=0;k<17;k++){put(g,sg,bm[k%2],-3.84+k*.48,9.95,-4.2);put(g,sg,bm[k%2],-3.84+k*.48,8.15,-4.2)}
  const hm=add(o.c,glowT,.5),h=new T.Sprite(hm);h.scale.set(17,9,1);h.position.set(0,8.6,-7);g.add(h);
  const rm=add(o.c,glowT,.5),rf=face(g,11,9,rm,0,.03,3.4);rf.rotation.x=-Math.PI/2;
@@ -772,6 +784,18 @@ function shop(i,o){
 }
 const at=id=>ids.indexOf(id);
 const spin=[];
+shop(at('wetherlathe'),{...SHOP.wetherlathe,key:'wetherlathe',extra(g){
+ const st=L('#ffc72e'),pole=L('#b9c6c6'),wood=L('#d9a866',rep('wood',1,1)),conc=L('#8fa09a'),bar=L('#7c2c1a');
+ /* roof: the next floor is already going up */
+ for(const x of[-4.5,4.5])for(const z of[-4,-8]){box(g,.55,1.5,.55,conc,x,8.7,z);for(const d of[-.15,.15])box(g,.05,.9,.05,bar,x+d,9.8,z)}
+ /* tower crane, with a beam on the hook */
+ for(const x of[-.28,.28])for(const z of[-.28,.28])box(g,.1,4.6,.1,st,3.1+x,10.1,-7.4+z);for(let k=0;k<7;k++){const b=box(g,.08,.85,.08,st,3.1,8.2+k*.6,-7.1);b.rotation.z=k%2?.75:-.75}
+ box(g,.9,.8,.9,L('#fff6e6'),3.1,12,-7.2);for(const y of[11.45,11.95])box(g,11,.1,.1,st,-.1,y,-6.9);for(let k=0;k<18;k++){const b=box(g,.06,.72,.06,st,-5.3+k*.6,11.7,-6.9);b.rotation.z=k%2?.8:-.8}box(g,1.3,.9,.8,conc,4.9,11.5,-7);
+ const hk=new T.Group();hk.userData.dyn=1;hk.position.set(-4.9,11.4,-6.7);g.add(hk);box(hk,.05,.9,.05,L('#1c2527'),0,-.45,0);box(hk,2.3,.28,.28,bar,0,-1,0);spin.push({slow:hk});
+ /* scaffold, timber and crew */
+ for(const x of[-8.3,-5.7])for(const z of[-1.2,-2.5])box(g,.1,6,.1,pole,x,3.1,z);for(const y of[2.5,5]){box(g,2.9,.12,1.5,wood,-7,y,-1.85);box(g,2.7,.07,.07,pole,-7,y+.85,-1.2)}const br=box(g,.07,3.5,.07,pole,-7,3.7,-1.15);br.rotation.z=.8;
+ man(g,-7,-1.8,'#ff8d3a',{y:2.5,hat:'#ffc72e',vest:1,wave:1});man(g,5.9,-1,'#2f8fe0',{r:-.4,hat:'#fff6e6',hold:1});man(g,-5.2,-.8,'#ff8d3a',{r:.5,hat:'#ffc72e',vest:1});
+ for(let k=0;k<4;k++)for(let j=0;j<3-(k>2?1:0);j++)box(g,2.8,.2,.34,wood,7.9,.35+k*.24,-2.5+j*.42);conus(g,6.6,-.6);conus(g,9.3,-.7)}});
 shop(at('ironlane'),{...SHOP.ironlane,key:'ironlane',extra(g){
  const ty=L('#101f24'),hub=L('#c7d3d3');const tor=new T.TorusGeometry(.42,.2,10,20);
  for(let k=0;k<3;k++){const t=put(g,tor,ty,-4.4,.38+k*.38,-1.9);t.rotation.x=Math.PI/2}for(let k=0;k<2;k++){const t=put(g,tor,ty,-3.3,.38+k*.38,-1.8);t.rotation.x=Math.PI/2}
